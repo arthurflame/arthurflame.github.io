@@ -1,0 +1,62 @@
+title = "Arthur Flame"
+baseURL = "https://arthurflame.github.io/"
+locale = "en-us"
+defaultContentLanguage = "en"
+theme = "hugo-blog-awesome"
+enableEmoji = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+# Code highlighting via CSS classes; goat ASCII diagrams work out of the box (```goat blocks)
+[markup]
+  [markup.highlight]
+    noClasses = false
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+
+[menus]
+  [[menus.main]]
+    pageRef = "/"
+    name = "Home"
+    weight = 10
+  [[menus.main]]
+    pageRef = "tech"
+    name = "Tech"
+    weight = 20
+  [[menus.main]]
+    pageRef = "posts"
+    name = "Posts"
+    weight = 30
+  [[menus.main]]
+    pageRef = "bio"
+    name = "Bio"
+    weight = 40
+
+[params]
+  sitename = "arthurflame"
+  defaultColor = "dark"
+  description = "Technical writing and posts by Arthur."
+  mainSections = ["tech", "posts"]
+  toc = true
+  tocOpen = false
+  goToTop = true
+  rssFeedDescription = "summary"
+
+  [params.author]
+    avatar = "avatar.jpg"
+    intro = "Arthur"
+    name = "Arthur"
+    description = "Complete technical works"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/arthurflame"
+
+  [[params.socialIcons]]
+    name = "Rss"
+    url = "/index.xml"
